@@ -1,5 +1,5 @@
 # crate-digging-au
-Crate Digging App
+Free Crate Digging App for DJs by Disko Doktor.
 ## Licence
 
 **Crate Digging Au**
